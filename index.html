@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>తెలుగు సామెతలు</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splashScreen" class="splash-screen">
+    <img src="images/logo.png" alt="Logo">
+    <h1>తెలుగు సామెతలు</h1>
+    <p>తెలుగు సంస్కృతి • మన సంపద</p>
+</div>
+<header>
+  <div class="top">
+    <span>☰</span>
+    <div class="app-title">
+        <img src="images/logo.png" class="app-logo">
+        <div>
+            <h1>తెలుగు సామెతలు</h1>
+            <p>Telugu Samethalu</p>
+        </div>
+    </div>
+    <span>⋮</span>
+  </div>
+  <div class="banner">
+    <h2>మన పెద్దల మాటలు<br>జీవితానికి బాటలు</h2>
+    <p>తెలుగు సంస్కృతి • మన సంపద</p>
+  </div>
+</header>
+
+<main>
+  <input type="search" id="search"
+  placeholder="🔍 సామెత కోసం వెతకండి...">
+
+  <section class="categories">
+    <div onclick="showCategory('అన్ని సామెతలు')">📚<br>అన్ని సామెతలు<br>(1000+)</div>
+    <div onclick="showCategory('ఈ రోజు సామెత')">📅<br>ఈ రోజు సామెత</div>
+    <div onclick="showCategory('ఇష్టమైనవి')">💛<br>ఇష్టమైనవి</div>
+    <div onclick="showCategory('వ్యవసాయ సామెతలు')">🌱<br>వ్యవసాయ సామెతలు</div>
+    <div onclick="showCategory('నీతి సామెతలు')">⚖️<br>నీతి సామెతలు</div>
+    <div onclick="showCategory('తెలంగాణ సామెతలు')">👥<br>తెలంగాణ సామెతలు</div>
+  </section>
+
+  <h2 class="heading">☀️ ఈ రోజు సామెత</h2>
+
+  <div class="quote">
+    <h2>కష్టే ఫలి</h2>
+    <p>కష్టపడితేనే ఫలితం దక్కుతుంది.</p>
+    <button onclick="shareQuote()">షేర్ చేయండి ↗</button>
+  </div>
+
+  <h2 class="heading">📖 మరిన్ని సామెతలు</h2>
+  <div id="quotes"></div>
+</main>
+
+
+<nav>
+  <span onclick="goHome()">🏠<br>హోమ్</span>
+
+  <span onclick="showCategory('అన్ని సామెతలు')">
+    📚<br>సామెతలు
+  </span>
+
+  <span onclick="showFavorites()">
+    ❤️<br>ఇష్టమైనవి
+  </span>
+<span onclick="showSettings()">⚙️<br>సెట్టింగ్స్</span>
+  <span onclick="showAbout()">ℹ️<br>గురించి</span>
+</nav>
+
+
+<script src="script.js"></script>
+</body>
+</html>

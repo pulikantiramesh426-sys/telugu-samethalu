@@ -1,0 +1,296 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f5f7f2;
+  color: #202820;
+  padding-bottom: 85px;
+}
+
+header {
+  background: #075b36;
+  color: white;
+  border-radius: 0 0 25px 25px;
+  overflow: hidden;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 18px;
+  text-align
+    : center;
+}
+
+.top h1 {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.top p {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #d5f5df;
+}
+
+.top span {
+  font-size: 25px;
+}
+
+.banner {
+  background: linear-gradient(135deg, #16844b, #063f28);
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.banner h2 {
+  font-size: 25px;
+  line-height: 1.7;
+}
+
+.banner p {
+  margin-top: 10px;
+  color: #d5f5df;
+}
+
+main {
+  padding: 18px;
+}
+
+#search {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  font-size: 16px;
+  background: white;
+  margin-bottom: 22px;
+  outline: none;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.categories div {
+  padding: 20px 5px;
+  text-align: center;
+  border-radius: 17px;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.8;
+  background: #dcf5e3;
+  min-height: 105px;
+  box-shadow: 0 3px 8px #00000010;
+}
+
+.categories div:nth-child(2) {
+  background: #ffe5e5;
+}
+
+.categories div:nth-child(3) {
+  background: #fff1c9;
+}
+
+.categories div:nth-child(4) {
+  background: #dff2ff;
+}
+
+.categories div:nth-child(5) {
+  background: #eee1ff;
+}
+
+.categories div:nth-child(6) {
+  background: #d8f0e2;
+}
+
+.heading {
+  font-size: 20px;
+  margin: 25px 0 15px;
+  color: #075b36;
+}
+
+.quote {
+  background: white;
+  border: 2px solid #b1d77e;
+  border-radius: 20px;
+  padding: 22px 16px;
+  text-align: center;
+  box-shadow: 0 4px 12px #00000010;
+}
+
+.quote h2 {
+  color: #145c36;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.quote p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+button {
+  background: #087a43;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 25px;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+#quotes {
+  display: grid;
+  gap: 12px;
+}
+
+.quote-item {
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  border-left: 4px solid #16844b;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background: white;
+  padding: 13px 4px;
+  box-shadow: 0 -3px 12px #00000015;
+  text-align: center;
+}
+
+nav span {
+  font-size: 13px;
+  color: #176b43;
+  line-height: 1.8;
+}
+.app-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.app-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.splash-screen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #006b3c, #003d27);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    color: white;
+    text-align: center;
+}
+
+.splash-screen img {
+    width: 150px;
+    height: 150px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.splash-screen h1 {
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+.splash-screen p {
+    font-size: 16px;
+}
+.splash-screen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #006b3c, #003d27);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    color: white;
+    text-align: center;
+}
+
+.splash-screen img {
+    width: 150px;
+    height: 150px;
+    border-radius: 25px;
+    object-fit: cover;
+    animation: logoZoom 1.5s ease-in-out;
+}
+
+.splash-screen h1 {
+    font-size: 28px;
+    margin-top: 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.splash-screen p {
+    font-size: 16px;
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes logoZoom {
+    from {
+        transform: scale(0.9);
+        opacity: 0.5;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+/* Dark Mode */
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode header,
+body.dark-mode nav {
+    background: #1b1b1b;
+    color: white;
+}
+
+body.dark-mode .quote {
+    background: #252525;
+    color: white;
+    border-color: #444;
+}
+
+body.dark-mode .heading {
+    color: #90ee90;
+}
+
+body.dark-mode button {
+    background: #087a4b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+}

@@ -1,0 +1,24 @@
+
+{
+  "name": "తెలుగు సామెతలు",
+  "short_name": "సామెతలు",
+  "description": "తెలుగు సంస్కృతి • మన సంపద",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#075b36",
+  "theme_color": "#075b36",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

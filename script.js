@@ -615,3 +615,15 @@ function showPrivacyPolicy() {
         <button onclick="goHome()">🏠 Homeకి వెళ్లండి</button>
     `;
 }
+// Service Worker Registration
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(function () {
+        console.log("App Offline Support Ready");
+      })
+      .catch(function (error) {
+        console.log("Service Worker Error:", error);
+      });
+  });
+}

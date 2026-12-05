@@ -300,3 +300,11 @@ body.dark-mode button {
     object-fit: contain;
     animation: none;
 }
+#splashScreen img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 15px;
+    animation: none !important;
+    transform: none !important;
+}

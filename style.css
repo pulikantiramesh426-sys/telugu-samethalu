@@ -311,4 +311,25 @@ body.dark-mode button {
         opacity: 1;
     }
 }
+/* Splash Screen Logo Size Fix */
+#splashScreen {
+    position: fixed;
+    inset: 0;
+    background: #075b36;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 99999;
+}
 
+#splashScreen img {
+    width: 90px !important;
+    height: 90px !important;
+    max-width: 90px !important;
+    max-height: 90px !important;
+    object-fit: contain;
+    border-radius: 15px;
+    animation: none !important;
+    transform: none !important;
+}

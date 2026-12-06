@@ -295,13 +295,7 @@ body.dark-mode button {
     border-radius: 10px;
 }
 
-#splashScreen img {
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-    border-radius: 15px;
-    animation: smoothFade 1.5s ease-in-out;
-}
+
 
 @keyframes smoothFade {
     from {

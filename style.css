@@ -327,3 +327,36 @@ body.dark-mode button {
     animation: none !important;
     transform: none !important;
 }
+/* INTRO SPLASH ANIMATION */
+#introSplash {
+    position: fixed;
+    inset: 0;
+    background: #075b36;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999999;
+}
+
+#introSplash img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 15px;
+    animation: introZoom 2s ease-in-out forwards;
+}
+
+@keyframes introZoom {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

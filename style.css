@@ -1,4 +1,10 @@
-
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
 * {
   margin: 0;
   padding: 0;
@@ -327,15 +333,19 @@ body.dark-mode button {
     animation: none !important;
     transform: none !important;
 }
-/* INTRO SPLASH ANIMATION */
+
+/* INTRO SPLASH - FINAL */
 #introSplash {
     position: fixed;
     inset: 0;
+    width: 100%;
+    height: 100%;
     background: #075b36;
     display: flex;
     justify-content: center;
     align-items: center;
     z-index: 999999;
+    animation: splashHide 4s ease forwards;
 }
 
 #introSplash img {
@@ -343,7 +353,7 @@ body.dark-mode button {
     height: 90px;
     object-fit: contain;
     border-radius: 15px;
-    animation: introZoom 2s ease-in-out forwards;
+    animation: introZoom 3s ease-in-out forwards;
 }
 
 @keyframes introZoom {
@@ -351,8 +361,8 @@ body.dark-mode button {
         transform: scale(0.5);
         opacity: 0;
     }
-    50% {
-        transform: scale(1.2);
+    60% {
+        transform: scale(1.15);
         opacity: 1;
     }
     100% {
@@ -360,23 +370,15 @@ body.dark-mode button {
         opacity: 1;
     }
 }
-/* SPLASH AUTO EXIT FIX */
-#introSplash {
-    animation: splashHide 3.5s ease forwards !important;
-}
-
-#introSplash img {
-    animation: introZoom 2.5s ease-in-out forwards !important;
-}
 
 @keyframes splashHide {
-    0%, 75% {
+    0%, 80% {
         opacity: 1;
         visibility: visible;
     }
     100% {
         opacity: 0;
         visibility: hidden;
-        pointer-events: none;
     }
 }
+

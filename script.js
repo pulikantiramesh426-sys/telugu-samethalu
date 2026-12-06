@@ -627,3 +627,21 @@ if ("serviceWorker" in navigator) {
       });
   });
 }
+
+// INTRO SPLASH - SMOOTH EXIT
+window.addEventListener("load", function () {
+    const intro = document.getElementById("introSplash");
+
+    if (intro) {
+        setTimeout(function () {
+            intro.style.transition = "opacity 0.6s ease";
+            intro.style.opacity = "0";
+
+            setTimeout(function () {
+                intro.remove();
+            }, 600);
+
+        }, 2000);
+    }
+});
+

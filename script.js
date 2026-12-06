@@ -518,12 +518,7 @@ async function shareQuoteImage(name, meaning) {
     }
   }, "image/png");
 }
-setTimeout(function() {
-    const splash = document.getElementById("splashScreen");
-    if (splash) {
-        splash.style.display = "none";
-    }
-}, 2000);
+
 function showSettings() {
     const quotes = document.getElementById("quotes");
 
@@ -628,20 +623,20 @@ if ("serviceWorker" in navigator) {
   });
 }
 
-// INTRO SPLASH - SMOOTH EXIT
-window.addEventListener("load", function () {
+
+/* FINAL INTRO SPLASH */
+(function () {
     const intro = document.getElementById("introSplash");
 
-    if (intro) {
+    if (!intro) return;
+
+    setTimeout(function () {
+        intro.style.opacity = "0";
+
         setTimeout(function () {
-            intro.style.transition = "opacity 0.6s ease";
-            intro.style.opacity = "0";
+            intro.remove();
+        }, 700);
 
-            setTimeout(function () {
-                intro.remove();
-            }, 600);
-
-        }, 2000);
-    }
-});
+    }, 2500);
+})();
 

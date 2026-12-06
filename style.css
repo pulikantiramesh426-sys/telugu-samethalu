@@ -360,3 +360,23 @@ body.dark-mode button {
         opacity: 1;
     }
 }
+/* SPLASH AUTO EXIT FIX */
+#introSplash {
+    animation: splashHide 3.5s ease forwards !important;
+}
+
+#introSplash img {
+    animation: introZoom 2.5s ease-in-out forwards !important;
+}
+
+@keyframes splashHide {
+    0%, 75% {
+        opacity: 1;
+        visibility: visible;
+    }
+    100% {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+}

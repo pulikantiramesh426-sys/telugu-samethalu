@@ -24,7 +24,12 @@ header {
   border-radius: 0 0 25px 25px;
   overflow: hidden;
 }
-
+header,
+main {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
 .top {
   display: flex;
   align-items: center;

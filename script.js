@@ -459,7 +459,9 @@ function shareOnWhatsApp(name, meaning) {
     "🌿 తెలుగు సామెతలు 🌿\n\n" +
     "📖 " + name + "\n\n" +
     "అర్థం: " + meaning +
-    "\n\nమన తెలుగు సామెతలను అందరికీ పంచండి ❤️";
+"\n\nమన తెలుగు సామెతలను అందరికీ పంచండి ❤️" +
+"\n\n📱 మన యాప్ లింక్:" +
+"\nhttps://pulikantiramesh426-sys.github.io/telugu-samethalu/";
 
   const url =
     "https://wa.me/?text=" + encodeURIComponent(message);

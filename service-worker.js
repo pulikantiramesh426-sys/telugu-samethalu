@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "telugu-samethalu-v7";
+const CACHE_NAME = "telugu-samethalu-v8";
 
 const FILES_TO_CACHE = [
   "./",

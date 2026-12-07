@@ -340,7 +340,6 @@ function showCategory(category) {
     result = samethalu.filter(
         item => item.name !== getDailySametha().name
     );
-  }
   } else if (category === "ఈ రోజు సామెత") {
     result = [getDailySametha()];
     updateDailySametha();

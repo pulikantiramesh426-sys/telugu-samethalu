@@ -355,7 +355,9 @@ function showCategory(category) {
 function goHome() {
   document.getElementById("search").value = "";
   document.querySelector(".heading").textContent = "📖 మరిన్ని సామెతలు";
-  displayQuotes(samethalu);
+  displayQuotes(
+  samethalu.filter(item => item.name !== getDailySametha().name)
+);
   window.scrollTo({top:0, behavior:"smooth"});
 }
 

@@ -340,6 +340,7 @@ function showCategory(category) {
     result = samethalu;
   } else if (category === "ఈ రోజు సామెత") {
     result = [getDailySametha()];
+    updateDailySametha();
   } else if (category === "ఇష్టమైనవి") {
     result = samethalu.filter(x => favorites.includes(x.name));
   } else {

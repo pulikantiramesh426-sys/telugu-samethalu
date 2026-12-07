@@ -345,8 +345,7 @@ body.dark-mode button {
     justify-content: center;
     align-items: center;
     z-index: 999999;
-    animation: splashHide 4s ease forwards;
-}
+    }
 
 #introSplash img {
     width: 90px;

@@ -381,13 +381,22 @@ function showAbout() {
 }
 
 function shareQuote() {
-  const quote = "తెలుగు సామెతలు - మన పెద్దల మాటలు";
+    const daily = getDailySametha();
 
-  if (navigator.share) {
-    navigator.share({text:quote}).catch(()=>{});
-  } else {
-    alert(quote);
-  }
+    const quote =
+        "🌿 తెలుగు సామెతలు 🌿\n\n" +
+        "📖 " + daily.name + "\n\n" +
+        "అర్థం: " + daily.meaning + "\n\n" +
+        "మన తెలుగు సామెతలను అందరికీ పంచండి ❤️";
+
+    if (navigator.share) {
+        navigator.share({
+            title: "ఈ రోజు సామెత",
+            text: quote
+        }).catch(() => {});
+    } else {
+        alert(quote);
+    }
 }
 
 document.getElementById("search").addEventListener("input", function() {

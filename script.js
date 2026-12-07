@@ -410,7 +410,9 @@ document.getElementById("search").addEventListener("input", function() {
   displayQuotes(result);
 });
 
-displayQuotes(samethalu.filter(item => item !== getDailySametha()));
+displayQuotes(
+  samethalu.filter(item => item.name !== getDailySametha().name)
+);
 
 function getDailySametha() {
   const today = new Date();

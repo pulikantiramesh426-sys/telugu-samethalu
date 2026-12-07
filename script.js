@@ -324,8 +324,19 @@ function displayQuotes(list) {
     photo.textContent = "🖼️ Photo Share";
     photo.onclick = () =>
       shareQuoteImage(item.name, item.meaning);
+const copy = document.createElement("button");
+copy.textContent = "📋 కాపీ చేయండి";
 
-    card.append(title, meaning, fav, whatsapp, photo);
+copy.onclick = async () => {
+  const text = item.name + "\n\nఅర్థం: " + item.meaning;
+  try {
+    await navigator.clipboard.writeText(text);
+    alert("కాపీ అయింది!");
+  } catch (error) {
+    alert("కాపీ చేయడం సాధ్యం కాలేదు");
+  }
+};
+    card.append(title, meaning, fav, whatsapp, photo, copy);
     box.appendChild(card);
   });
 }

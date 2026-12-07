@@ -417,8 +417,8 @@ function getDailySametha() {
 function updateDailySametha() {
   const daily = getDailySametha();
 
-  const title = document.querySelector(".quote h2");
-  const meaning = document.querySelector(".quote p");
+  const title = document.querySelector("#dailyQuote h2");
+const meaning = document.querySelector("#dailyQuote p");
 
   if (title && meaning) {
     title.textContent = daily.name;

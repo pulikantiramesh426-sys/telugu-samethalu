@@ -625,18 +625,19 @@ if ("serviceWorker" in navigator) {
 
 
 /* FINAL INTRO SPLASH */
-(function () {
+window.addEventListener("load", function () {
     const intro = document.getElementById("introSplash");
 
     if (!intro) return;
 
     setTimeout(function () {
+        intro.style.transition = "opacity 0.6s ease";
         intro.style.opacity = "0";
 
         setTimeout(function () {
             intro.remove();
-        }, 700);
+        }, 600);
 
     }, 2500);
-})();
+});
 

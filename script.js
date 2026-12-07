@@ -337,7 +337,10 @@ function showCategory(category) {
   let result;
 
   if (category === "అన్ని సామెతలు") {
-    result = samethalu;
+    result = samethalu.filter(
+        item => item.name !== getDailySametha().name
+    );
+  }
   } else if (category === "ఈ రోజు సామెత") {
     result = [getDailySametha()];
     updateDailySametha();
